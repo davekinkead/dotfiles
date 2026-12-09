@@ -11,7 +11,7 @@ return {
     },
     opts = {
       enabled = true,
-      message_template = " <author> • <date> • <summary>",
+      message_template = " <author> • <date> • <sha> • <summary>",
       date_format = "%r",
       virtual_text_column = 1,
     },

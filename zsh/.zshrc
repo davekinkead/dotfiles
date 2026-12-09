@@ -108,5 +108,9 @@ source $ZSH/oh-my-zsh.sh
 
 . "/opt/homebrew/opt/asdf/libexec/asdf.sh"
 
+alias gpo='git pull origin'
 alias gpom='git pull origin $(git_main_branch)'
 alias gppo='git push origin'
+alias wts='wt switch'
+
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi
